@@ -9,4 +9,4 @@ def greet(name: str) -> str:
 
 
 if __name__ == "__main__":
-    print(greet(sys.argv[1] if len(sys.argv) > 1 else "world"))
+    print(greet(" ".join(sys.argv[1:]) or "world"))
